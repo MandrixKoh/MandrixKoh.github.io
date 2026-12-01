@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D OpenGL Robot Model and Animation — Mandrix Koh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-head"><div class="wrap">
+    <a class="brand" href="index.html">Mandrix Koh</a>
+    <nav><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About</a></nav>
+  </div></header>
+  <main class="wrap">
+    <p class="back"><a href="projects.html">← All projects</a></p>
+    <article class="project">
+      <h1 class="page-title">3D OpenGL Robot Model and Animation</h1>
+      <ul class="tags"><li class="t-cpp">C++</li><li class="t-opengl">OpenGL</li><li class="t-solo">Solo</li></ul>
+      <img class="hero-media" src="img/robot.png" alt="3D Android robot model rendered in OpenGL">
+      <div class="prose">
+        <p>My first project: a 3D recreation of the Android robot, modelled and animated entirely in code.</p>
+        <p><a class="btn" href="https://github.com/MandrixKoh/OpenGL-Robot/releases/latest">Download for Windows</a></p>
+        <h2>My role</h2>
+        <p>Solo project: I modelled, animated and programmed everything.</p>
+        <h2>Key features</h2>
+        <ul><li>Multiple code-driven animations: idle, wave, walk/attack and a flip</li><li>Rotatable, zoomable camera</li><li>Pause and reset for the animations</li></ul>
+        <h2>Controls</h2>
+        <table class="controls">
+          <tr><td><kbd>Z</kbd></td><td>Idle animation</td></tr>
+          <tr><td><kbd>X</kbd></td><td>Wave animation</td></tr>
+          <tr><td><kbd>V</kbd></td><td>Walk / attack animation</td></tr>
+          <tr><td><kbd>B</kbd></td><td>Flip animation</td></tr>
+          <tr><td><kbd>P</kbd></td><td>Pause animations</td></tr>
+          <tr><td><kbd>R</kbd></td><td>Reset animations</td></tr>
+          <tr><td><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd></td><td>Rotate camera</td></tr>
+          <tr><td><kbd>W</kbd> <kbd>S</kbd></td><td>Zoom in / out</td></tr>
+          <tr><td><kbd>I</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd> <kbd>O</kbd></td><td>Move the light</td></tr>
+          <tr><td><kbd>3</kbd> / <kbd>4</kbd></td><td>Solid / wireframe view</td></tr>
+        </table>
+        <h2>Challenges</h2>
+        <p>Hierarchical modelling, where each body part moves relative to the part it's attached to, was hard to understand at first. I re-watched the lectures and built small test scenes, experimenting until it clicked.</p>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Mandrix Koh</span>
+    <span class="links"><a href="mailto:Mrmandrixkoh@gmail.com">Email</a> <a href="https://www.linkedin.com/in/mandrix-koh" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/MandrixKoh" target="_blank" rel="noopener">GitHub</a></span>
+  </footer>
+</body>
+</html>
